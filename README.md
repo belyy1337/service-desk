@@ -16,3 +16,6 @@ output: src-tauri/target/release/***.exe
 
 ### БД
 База `desk.sqlite3` находится в `%LOCALAPPDATA%\ru.practice.servicedesk`
+
+### Отправка уведомлений в телеграм
+Для отправки уведомлений в бота в телеграмме может потребоваться VPN, из-за блокировок мессенджера
